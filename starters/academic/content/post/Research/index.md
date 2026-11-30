@@ -74,6 +74,6 @@ TBD
 
 ## Interested? Contact us
 
-- Please send your application to contact@ccibonn.ai (cc: aditya.rastogi@ukbonn.de), mentioning the role you want to apply for along with your CV and a short cover letter (~ 1 page, about yourself (not included in CV) and your research interest).
+- Please send your application to contact@ccibonn.ai, mentioning the role you want to apply for along with your CV and a short cover letter (~ 1 page, about yourself (not included in CV) and your research interest).
 
 - **Important:** If you are applying for a master thesis position, please also mention in your email information like "when you want to start the thesis work", "would you be interested in moving to Bonn for your thesis", "do you want to pursue PhD after your thesis" and "whether you already have a professor in your college to be your co-advisor (if required by your institute)".
